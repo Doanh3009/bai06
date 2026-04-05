@@ -1,0 +1,9 @@
+# Bỏ qua thư mục build của Maven
+target/
+*/target/
+**/*/target/
+
+# Bỏ qua các file thực thi
+*.jar
+*.war
+*.class
